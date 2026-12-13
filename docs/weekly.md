@@ -1,5 +1,5 @@
-# Weekly Model Report — Week ending 2026-12-05
-_Period: 2026-11-29 → 2026-12-05_
+# Weekly Model Report — Week ending 2026-12-12
+_Period: 2026-12-06 → 2026-12-12_
 
 _No model evaluations this week._
-_Generated 2026-12-05_
+_Generated 2026-12-13_
